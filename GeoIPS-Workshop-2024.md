@@ -29,13 +29,13 @@ tar -xvzf test_data_2024_tutorial.tgz
 
 # Full GeoIPS Pre-installation
 
-This year, in addition to the main GeoIPS code base, we require you to install two plugins that will be used as part of the tutorials. In total these packages will require 20 Gigabytes of space and around an hour to download and test, so please budget your time and resources accordingly. Bandwidth at the conference site will be limited given the number of attendees, and hotel Wi-Fi is notoriously unreliable, so do this beforehand with a stable connection!
+This year, in addition to the main GeoIPS code base, we require you to install two plugins that will be used as part of the tutorials. In total these packages will require **20 Gigabytes of space and around an hour to download and test**, so please budget your time and resources accordingly. Bandwidth at the conference site will be limited given the number of attendees, and hotel Wi-Fi is notoriously unreliable, so do this beforehand with a stable connection!
 
 To install GeoIPS on your platform, follow the instructions at the appropriate link for the machine you will be using for the conference:
 * For Linux users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/installation.rst
 * Mac users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/mac_installation.rst
 * Windows users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/windows_installation.rst
-  * As a Windows user, you’ll need to enable the Windows Subsystem for Linux (WSL) which requires administrative privileges. If you are on a work machine or GFE, contact your IT ASAP to get WSL set up. Otherwise consider having a backup option available e.g., a personal laptop or server you can SSH into.
+  * As a Windows user, you’ll need to enable the Windows Subsystem for Linux (WSL) which requires administrative privileges. **If you are on a work machine or GFE, contact your IT ASAP to get WSL set up**. Otherwise consider having a backup option available e.g., a personal laptop or server you can SSH into.
 
 Once you have the main GeoIPS code installed, you’ll need to follow the directions to install the geoips_clavrx and data_fusion plugins, available at 
 * https://github.com/NRLMMD-GEOIPS/geoips_clavrx#readme and 
