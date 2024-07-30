@@ -1,6 +1,6 @@
 # Registration and Official Workshop Website
 
-**Workshop deadline is 31 July 2024!**
+**Workshop registration deadline is 31 July 2024!**
 
 Register here:
 https://www.ssec.wisc.edu/meetings/geoips/2024-meeting/registration/
