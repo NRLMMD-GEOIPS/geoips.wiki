@@ -1,0 +1,54 @@
+# Installation Update Commands
+
+If you have already installed GeoIPS, please complete these commands to ensure you are fully up to date before the workshop.  Everyone will need to execute these commands immediately prior to the workshop, to ensure any last minute changes to the repos are reflected in your local install.
+
+```
+# Set all GeoIPS environment variables appropriately
+conda activate geoips
+git -C $GEOIPS_PACKAGES_DIR/geoips pull
+pip install -e $GEOIPS_PACKAGES_DIR/geoips[doc,lint,test,debug]
+git -C $GEOIPS_PACKAGES_DIR/geoips_clavrx pull
+pip install -e $GEOIPS_PACKAGES_DIR/geoips_clavrx
+git -C $GEOIPS_PACKAGES_DIR/data_fusion pull
+pip install -e $GEOIPS_PACKAGES_DIR/data_fusion
+create_plugin_registries
+cd $GEOIPS_TESTDATA_DIR
+wget https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz
+# --OR-- (only need wget or curl command)
+curl https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz -o test_data_2024_tutorial.tgz
+tar -xvzf test_data_2024_tutorial.tgz
+
+```
+
+# Full GeoIPS Pre-installation
+
+This year, in addition to the main GeoIPS code base, we require you to install two plugins that will be used as part of the tutorials. In total these packages will require 20 Gigabytes of space and around an hour to download and test, so please budget your time and resources accordingly. Bandwidth at the conference site will be limited given the number of attendees, and hotel Wi-Fi is notoriously unreliable, so do this beforehand with a stable connection!
+
+To install GeoIPS on your platform, follow the instructions at the appropriate link for the machine you will be using for the conference:
+* For Linux users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/installation.rst
+* Mac users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/mac_installation.rst
+* Windows users: https://github.com/NRLMMD-GEOIPS/geoips/blob/main/docs/source/starter/windows_installation.rst
+  * As a Windows user, you’ll need to enable the Windows Subsystem for Linux (WSL) which requires administrative privileges. If you are on a work machine or GFE, contact your IT ASAP to get WSL set up. Otherwise consider having a backup option available e.g., a personal laptop or server you can SSH into.
+
+Once you have the main GeoIPS code installed, you’ll need to follow the directions to install the geoips_clavrx and data_fusion plugins, available at 
+* https://github.com/NRLMMD-GEOIPS/geoips_clavrx#readme and 
+* https://github.com/NRLMMD-GEOIPS/data_fusion#readme respectively.
+
+If you are not sure what a plugin is or what they do, don’t worry—we'll be covering that in the tutorials!
+
+Then we have one additional test dataset to download for the tutorials (~140MB), using these commands:
+
+```
+# Set all GeoIPS environment variables appropriately
+cd $GEOIPS_TESTDATA_DIR
+wget https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz
+# --OR-- (only need wget or curl command)
+curl https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz -o test_data_2024_tutorial.tgz
+tar -xvzf test_data_2024_tutorial.tgz
+
+```
+
+If you run into any issues, please reach out to us on the GeoIPS Slack (https://geoips.slack.com/) and not by email. This will help us keep issues and questions consolidated.
+
+Looking forward to seeing you all in Madison,
+The GeoIPS Workshop Team
