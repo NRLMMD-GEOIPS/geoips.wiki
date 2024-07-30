@@ -1,3 +1,9 @@
+# Registration and Official Workshop Website
+
+**Workshop deadline is 31 July 2024!**
+
+https://www.ssec.wisc.edu/meetings/geoips/2024-meeting/registration/
+
 # Installation Update Commands
 
 If you have already installed GeoIPS, please complete these commands to ensure you are fully up to date before the workshop.  Everyone will need to execute these commands immediately prior to the workshop, to ensure any last minute changes to the repos are reflected in your local install.
@@ -71,3 +77,8 @@ The GeoIPS Workshop Team
 ## Friday 9 August
 
 * **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
+
+# Meeting Logistics
+* Coffee will be available in the pre-function area outside of room 235 (SE corner of the building) all week.  Room 205 (SW corner of the building) is in close proximity just down the hall.
+* A water-bottle filler is available right outside the restrooms.  Disposable water bottles will not be provided.
+* Lunches are on your own.  There are a wide variety of food carts, indoor/outdoor dining at Memorial Union and restaurants all within walking distance (map will be provided).  Please be aware that you cannot bring food into the Pyle Center because of the city's health code.  (Drinks are okay.)
