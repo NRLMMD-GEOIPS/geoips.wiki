@@ -19,12 +19,14 @@ pip install -e $GEOIPS_PACKAGES_DIR/geoips_clavrx
 git -C $GEOIPS_PACKAGES_DIR/data_fusion pull
 pip install -e $GEOIPS_PACKAGES_DIR/data_fusion
 create_plugin_registries
+```
+Additionally, if you have not downloaded the tutorial test datasets, please run these commands as well:
+```
 cd $GEOIPS_TESTDATA_DIR
 wget https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz
 # --OR-- (only need wget or curl command)
 curl https://io2.cira.colostate.edu/s/gTLejKKgigbG7Pj/download/test_data_2024_tutorial.tgz -o test_data_2024_tutorial.tgz
 tar -xvzf test_data_2024_tutorial.tgz
-
 ```
 
 # Full GeoIPS Pre-installation
