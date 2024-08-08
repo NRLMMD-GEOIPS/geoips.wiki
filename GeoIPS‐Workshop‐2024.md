@@ -25,7 +25,7 @@ Schedule:
 
 ## Friday 9 August
 
-Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/pmh-tpjw-doz)
+Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/pmh-tpjw-doz)  ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬#
 
 
 * **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
