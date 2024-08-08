@@ -1,5 +1,3 @@
-# Registration and Official Workshop Website
-
 # Schedule
 ## Thursday 8 August 
 
