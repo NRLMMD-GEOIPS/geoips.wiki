@@ -4,7 +4,7 @@
 Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz)
 
 * **8am** - A/V Check in Room 235
-* **8:30am** - Check-in & Refreshments - with coffee! ☕
+* **8:30am** - Installation debugging, check-in & refreshments - with coffee! ☕
 * **Morning (9-12)**: 
   * An overview of GeoIPS (15 minutes)
   * Introduction of new GeoIPS features including documentation and the new CLI (15 minutes)
