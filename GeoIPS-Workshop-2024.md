@@ -1,6 +1,8 @@
 # Schedule
 ## Thursday 8 August 
 
+Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://usg01.safelinks.protection.office365.us/?url=https%3A%2F%2Fmeet.google.com%2Fpmh-tpjw-doz&data=05%7C02%7Cmelinda.surratt.civ%40us.navy.mil%7C333fac8e67594441585608dcb6fb4a03%7Ce3333e00c8774b87b6ad45e942de1750%7C0%7C0%7C638586437611469203%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=jcXTaKSZOzypMsiScORXYjQ7hPsTWgrHIMhtRmy5fR0%3D&reserved=0)
+
 * **8am** - A/V Check in Room 235
 * **8:30am** - Check-in & Refreshments - with coffee! ☕
 * **Morning (9-12)**: 
@@ -14,6 +16,9 @@
   * Intermediate/Advanced Users: Details on recent interface updates, and installation/implementation of advanced GeoIPS plugins.
 
 ## Friday 9 August
+
+Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://usg01.safelinks.protection.office365.us/?url=https%3A%2F%2Fmeet.google.com%2Fnyc-bdjn-ibq&data=05%7C02%7Cmelinda.surratt.civ%40us.navy.mil%7C333fac8e67594441585608dcb6fb4a03%7Ce3333e00c8774b87b6ad45e942de1750%7C0%7C0%7C638586437611473211%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=Qy3%2Bzo%2FDhKWZ5lkHdAb7qNblKrnRFakfr9i7Er0LBv4%3D&reserved=0)
+
 
 * **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
 
