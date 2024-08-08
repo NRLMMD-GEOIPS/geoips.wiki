@@ -6,7 +6,7 @@ Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.co
 We will be splitting into the beginner and advanced tutorial tracks part way through the morning session.  Beginner tutorial will stay on the same link, and the advanced tutorial will use the day 2 link (after 1030 central time):
 
 After 1030 Central time Day 1 advanced tutorial, and Day 2 Google Meet: 
-* [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/pmh-tpjw-doz)  ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬#
+* [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/nyc-bdjn-ibq)  ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬#
 
 
 Slides:
