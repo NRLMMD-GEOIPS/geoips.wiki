@@ -1,7 +1,7 @@
 # Schedule
 ## Thursday 8 August 
 
-Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz]
+Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz)
 
 * **8am** - A/V Check in Room 235
 * **8:30am** - Check-in & Refreshments - with coffee! ☕
@@ -17,7 +17,7 @@ Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz]
 
 ## Friday 9 August
 
-Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq]
+Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/pmh-tpjw-doz)
 
 
 * **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
