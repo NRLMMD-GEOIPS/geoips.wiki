@@ -1,9 +1,24 @@
 # Registration and Official Workshop Website
 
-**Workshop registration deadline is 31 July 2024!**
+# Schedule
+## Thursday 8 August 
 
-Register here:
-https://www.ssec.wisc.edu/meetings/geoips/2024-meeting/registration/
+* **8am** - A/V Check in Room 235
+* **8:30am** - Check-in & Refreshments - with coffee! ☕
+* **Morning (9-12)**: 
+  * An overview of GeoIPS (15 minutes)
+  * Introduction of new GeoIPS features including documentation and the new CLI (15 minutes)
+  * Introductions to GeoIPS community members (15 minutes)
+  * Introduce tutorial sessions and split groups into rooms based on attendance (5 minutes)
+  * “Combined” GeoIPS tutorial (split into two rooms to run through this)
+* **Afternoon (1:30-5:00)** parallel tutorial tracks for new users and for intermediate/advanced users:
+  * New Users: Running GeoIPS and installing/implementing basic plugins within GeoIPS.
+  * Intermediate/Advanced Users: Details on recent interface updates, and installation/implementation of advanced GeoIPS plugins.
+
+## Friday 9 August
+
+* **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
+
 
 # Installation Update Commands
 
@@ -61,25 +76,6 @@ If you run into any issues, please reach out to us on the GeoIPS Slack (https://
 
 Looking forward to seeing you all in Madison,
 The GeoIPS Workshop Team
-
-# Schedule
-## Thursday 8 August 
-
-* **8am** - A/V Check in Room 235
-* **8:30am** - Check-in & Refreshments - with coffee! ☕
-* **Morning (9-12)**: 
-  * An overview of GeoIPS (15 minutes)
-  * Introduction of new GeoIPS features including documentation and the new CLI (15 minutes)
-  * Introductions to GeoIPS community members (15 minutes)
-  * Introduce tutorial sessions and split groups into rooms based on attendance (5 minutes)
-  * “Combined” GeoIPS tutorial (split into two rooms to run through this)
-* **Afternoon (1:30-5:00)** parallel tutorial tracks for new users and for intermediate/advanced users:
-  * New Users: Running GeoIPS and installing/implementing basic plugins within GeoIPS.
-  * Intermediate/Advanced Users: Details on recent interface updates, and installation/implementation of advanced GeoIPS plugins.
-
-## Friday 9 August
-
-* **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
 
 # Meeting Logistics
 * Coffee will be available in the pre-function area outside of room 235 (SE corner of the building) all week.  Room 205 (SW corner of the building) is in close proximity just down the hall.
