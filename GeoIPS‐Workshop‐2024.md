@@ -3,6 +3,10 @@
 
 Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz), ‪(US) +1 919-525-2398‬ PIN: ‪777 163 753‬#
 
+We will be splitting into the beginner and advanced tutorial tracks part way through the morning session.  Beginner tutorial will stay on the same link, and the advanced tutorial will use the day 2 link (after 1030 central time):
+Day 2 and advanced tutorial Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/pmh-tpjw-doz)  ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬#
+
+
 Slides:
 * Chris S [GeoIPS Science and Tech Applications intro slides](https://docs.google.com/presentation/d/1lQtncGu8K5DBcMswmMU5zkyBpYkRo2YK/edit?usp=sharing&ouid=108324470141477755244&rtpof=true&sd=true)
 * Jeremy [GeoIPS Advancements](https://docs.google.com/presentation/d/1L85pGnai0rDEEofVlnGR-iiBA8Y_jUa_bKRT4-Iyyg4/edit#slide=id.g2ef95b2e4bc_2_0)
