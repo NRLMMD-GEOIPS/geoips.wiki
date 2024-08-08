@@ -2,19 +2,20 @@
 ## Thursday 8 August 
 
 Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz), ‪(US) +1 919-525-2398‬ PIN: ‪777 163 753‬#
-* Chris S [GeoIPS Science and Tech Applications intro slides](https://docs.google.com/presentation/d/1lQtncGu8K5DBcMswmMU5zkyBpYkRo2YK/edit?usp=sharing&ouid=108324470141477755244&rtpof=true&sd=true)
-* Jeremy [GeoIPS Advancements](https://docs.google.com/presentation/d/1L85pGnai0rDEEofVlnGR-iiBA8Y_jUa_bKRT4-Iyyg4/edit#slide=id.g2ef95b2e4bc_2_0)
-* [GeoIPS Combined Tutorial Slides](https://docs.google.com/presentation/d/1N3GrW1GN74CHJxkp6edESqaYwd9FH-UrAlyVZsfqias/edit?usp=sharing)
 
 Schedule
 * **8am** - A/V Check in Room 235
 * **8:30am** - Installation debugging, check-in & refreshments - with coffee! ☕
 * **Morning (9-12)**: 
   * An overview of GeoIPS (15 minutes)
+    * Chris S [GeoIPS Science and Tech Applications intro slides](https://docs.google.com/presentation/d/1lQtncGu8K5DBcMswmMU5zkyBpYkRo2YK/edit?usp=sharing&ouid=108324470141477755244&rtpof=true&sd=true)
+
   * Introduction of new GeoIPS features including documentation and the new CLI (15 minutes)
+    * Jeremy [GeoIPS Advancements](https://docs.google.com/presentation/d/1L85pGnai0rDEEofVlnGR-iiBA8Y_jUa_bKRT4-Iyyg4/edit#slide=id.g2ef95b2e4bc_2_0)
   * Introductions to GeoIPS community members (15 minutes)
   * Introduce tutorial sessions and split groups into rooms based on attendance (5 minutes)
   * “Combined” GeoIPS tutorial (split into two rooms to run through this)
+    * [GeoIPS Combined Tutorial Slides](https://docs.google.com/presentation/d/1N3GrW1GN74CHJxkp6edESqaYwd9FH-UrAlyVZsfqias/edit?usp=sharing)
 * **Afternoon (1:30-5:00)** parallel tutorial tracks for new users and for intermediate/advanced users:
   * New Users: Running GeoIPS and installing/implementing basic plugins within GeoIPS.
   * Intermediate/Advanced Users: Details on recent interface updates, and installation/implementation of advanced GeoIPS plugins.
