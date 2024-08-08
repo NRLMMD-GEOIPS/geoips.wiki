@@ -1,7 +1,7 @@
 # Schedule
 ## Thursday 8 August 
 
-Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz)
+Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz), ‪(US) +1 919-525-2398‬ PIN: ‪777 163 753‬#
 
 * **8am** - A/V Check in Room 235
 * **8:30am** - Installation debugging, check-in & refreshments - with coffee! ☕
