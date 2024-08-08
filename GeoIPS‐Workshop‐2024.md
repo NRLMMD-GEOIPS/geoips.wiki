@@ -4,6 +4,7 @@
 Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz), ‪(US) +1 919-525-2398‬ PIN: ‪777 163 753‬#
 * Chris S [GeoIPS Science and Tech Applications intro slides](https://docs.google.com/presentation/d/1lQtncGu8K5DBcMswmMU5zkyBpYkRo2YK/edit?usp=sharing&ouid=108324470141477755244&rtpof=true&sd=true)
 * Jeremy [GeoIPS Advancements](https://docs.google.com/presentation/d/1L85pGnai0rDEEofVlnGR-iiBA8Y_jUa_bKRT4-Iyyg4/edit#slide=id.g2ef95b2e4bc_2_0)
+* [GeoIPS Combined Tutorial Slides](https://docs.google.com/presentation/d/1N3GrW1GN74CHJxkp6edESqaYwd9FH-UrAlyVZsfqias/edit?usp=sharing)
 
 Schedule
 * **8am** - A/V Check in Room 235
