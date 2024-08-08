@@ -4,6 +4,7 @@
 Day 1 Google Meet: [https://meet.google.com/pmh-tpjw-doz](https://meet.google.com/pmh-tpjw-doz), ‪(US) +1 919-525-2398‬ PIN: ‪777 163 753‬#
 * [GeoIPS Science and Tech Applications intro slides](https://docs.google.com/presentation/d/1lQtncGu8K5DBcMswmMU5zkyBpYkRo2YK/edit?usp=sharing&ouid=108324470141477755244&rtpof=true&sd=true)
 
+Schedule
 * **8am** - A/V Check in Room 235
 * **8:30am** - Installation debugging, check-in & refreshments - with coffee! ☕
 * **Morning (9-12)**: 
