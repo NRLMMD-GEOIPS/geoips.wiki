@@ -31,10 +31,7 @@ Schedule:
 
 ## Friday 9 August
 
-Day 2 Google Meet: [https://meet.google.com/nyc-bdjn-ibq](https://meet.google.com/nyc-bdjn-ibq) US) +1 470-268-2329‬ PIN: ‪370 327 907‬#
-
-Advanced Tutorial: [https://meet.google.com/syp-mvwk-gzr](https://meet.google.com/syp-mvwk-gzr)
-Or dial: ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬#
+Day 2 Google Meet: [meet.google.com/syp-mvwk-gzr](https://meet.google.com/syp-mvwk-gzr) Or dial: ‪(US) +1 717-827-7043‬ PIN: ‪733 567 772‬# (just the one!)
 
 * **(9am-12; 1:30-5pm)** - Focus on one-on-one technical development sessions for both infrastructure development, and those interested in implementing their own functionality.
 
